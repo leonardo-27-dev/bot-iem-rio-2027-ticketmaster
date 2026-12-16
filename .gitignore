@@ -1,0 +1,5 @@
+# Arquivos locais e segredos de notificacao
+config.local.json
+alerts.log
+*.log
+ultima-selecao.json

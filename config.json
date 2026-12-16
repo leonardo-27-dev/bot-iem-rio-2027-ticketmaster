@@ -1,0 +1,24 @@
+{
+  "Url": "https://www.ticketmaster.com.br/event/iem-rio-2027",
+  "IntervalSeconds": 15,
+  "WatchCombos": true,
+  "WatchDays": [],
+  "WatchSectors": [],
+  "WatchRates": [
+    "Inteira",
+    "Meia-Entrada"
+  ],
+  "AlertOnChangesOnly": true,
+  "AlertOnInitialMatch": false,
+  "AlertOnStockIncrease": false,
+  "PlaySound": true,
+  "ContinuousAlarm": true,
+  "ShowWindowsNotification": true,
+  "OpenBrowserOnAlert": true,
+  "CopyUrlToClipboard": true,
+  "CooldownMinutes": 5,
+  "DiscordWebhookUrl": "",
+  "NtfyUrl": "",
+  "TelegramBotToken": "",
+  "TelegramChatId": ""
+}
